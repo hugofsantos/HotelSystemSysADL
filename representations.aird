@@ -43,7 +43,7 @@
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.sysadl.viewpoints/description/SysADL_vp.odesign#//@ownedViewpoints[name='SysADL.Structural']/@ownedRepresentations[name='SysADL.IBD']"/>
         <target xmi:type="sysadl:Configuration" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='CentralServerCP']/@composite"/>
       </ownedRepresentationDescriptors>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_9exiscD7EfGRQ5DltcXfJQ" name="Internal Block Diagram (Structural IBD)" repPath="#_9ew7oMD7EfGRQ5DltcXfJQ" changeId="3b4a9b58-38a3-4663-9270-e2ee656ce703">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_9exiscD7EfGRQ5DltcXfJQ" name="Internal Block Diagram (Structural IBD)" repPath="#_9ew7oMD7EfGRQ5DltcXfJQ" changeId="433bc697-4951-4cfa-82fb-5d1a5fad6378">
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.sysadl.viewpoints/description/SysADL_vp.odesign#//@ownedViewpoints[name='SysADL.Structural']/@ownedRepresentations[name='SysADL.IBD']"/>
         <target xmi:type="sysadl:Configuration" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite"/>
       </ownedRepresentationDescriptors>
@@ -61,7 +61,7 @@
     </ownedViews>
     <ownedViews xmi:type="viewpoint:DView" uid="_L2x-cPAtEfGFbc-8zGH7Bw">
       <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.sysadl.viewpoints/description/SysADL_vp.odesign#//@ownedViewpoints[name='SysADL.Behavioral']"/>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_NDbXwPAtEfGFbc-8zGH7Bw" name="new Block Definition Diagram (Behavior BDD)" repPath="#_NDY7gPAtEfGFbc-8zGH7Bw" changeId="dfd549d9-cb88-444a-9861-362751acab1b">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_NDbXwPAtEfGFbc-8zGH7Bw" name="new Block Definition Diagram (Behavior BDD)" repPath="#_NDY7gPAtEfGFbc-8zGH7Bw" changeId="7e8daa77-ede1-4320-a6fe-7c84696cad48">
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.sysadl.viewpoints/description/SysADL_vp.odesign#//@ownedViewpoints[name='SysADL.Behavioral']/@ownedRepresentations[name='BDD.Behavior']"/>
         <target xmi:type="sysadl:Package" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']"/>
       </ownedRepresentationDescriptors>
@@ -7144,69 +7144,69 @@
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_0UxkGvDZEfGH2aoed7Ic9g" id="(0.0,0.35)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_0UxkG_DZEfGH2aoed7Ic9g" id="(1.0,0.75)"/>
         </edges>
-        <edges xmi:type="notation:Edge" xmi:id="_UqcjgPDdEfGH2aoed7Ic9g" type="4001" element="_UqZgMPDdEfGH2aoed7Ic9g" source="_pnFxIMD8EfGRQ5DltcXfJQ" target="_is3xBcD8EfGRQ5DltcXfJQ">
-          <children xmi:type="notation:Node" xmi:id="_UqcjhPDdEfGH2aoed7Ic9g" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UqcjhfDdEfGH2aoed7Ic9g" y="-10"/>
+        <edges xmi:type="notation:Edge" xmi:id="_tu6WcPDxEfGH2aoed7Ic9g" type="4001" element="_tu2sMPDxEfGH2aoed7Ic9g" source="_pnFxIMD8EfGRQ5DltcXfJQ" target="_is3xBcD8EfGRQ5DltcXfJQ">
+          <children xmi:type="notation:Node" xmi:id="_tu6WdPDxEfGH2aoed7Ic9g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_tu6WdfDxEfGH2aoed7Ic9g" y="-10"/>
           </children>
-          <children xmi:type="notation:Node" xmi:id="_UqcjhvDdEfGH2aoed7Ic9g" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Uqcjh_DdEfGH2aoed7Ic9g" y="10"/>
+          <children xmi:type="notation:Node" xmi:id="_tu6WdvDxEfGH2aoed7Ic9g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_tu6Wd_DxEfGH2aoed7Ic9g" y="10"/>
           </children>
-          <children xmi:type="notation:Node" xmi:id="_UqcjiPDdEfGH2aoed7Ic9g" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UqcjifDdEfGH2aoed7Ic9g" y="10"/>
+          <children xmi:type="notation:Node" xmi:id="_tu69gPDxEfGH2aoed7Ic9g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_tu69gfDxEfGH2aoed7Ic9g" y="10"/>
           </children>
-          <styles xmi:type="notation:ConnectorStyle" xmi:id="_UqcjgfDdEfGH2aoed7Ic9g"/>
-          <styles xmi:type="notation:FontStyle" xmi:id="_UqcjgvDdEfGH2aoed7Ic9g" fontName="Inter" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Uqcjg_DdEfGH2aoed7Ic9g" points="[0, 10, -6, -341]$[5, 341, -1, -10]"/>
-          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_UqcjivDdEfGH2aoed7Ic9g" id="(0.5,0.5)"/>
-          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_Uqcji_DdEfGH2aoed7Ic9g" id="(0.5,0.5)"/>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_tu6WcfDxEfGH2aoed7Ic9g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_tu6WcvDxEfGH2aoed7Ic9g" fontName="Inter" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_tu6Wc_DxEfGH2aoed7Ic9g" points="[0, 10, -6, -341]$[5, 341, -1, -10]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_tu69gvDxEfGH2aoed7Ic9g" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_tu69g_DxEfGH2aoed7Ic9g" id="(0.5,0.5)"/>
         </edges>
-        <edges xmi:type="notation:Edge" xmi:id="_UqcjjPDdEfGH2aoed7Ic9g" type="4001" element="_UqZgNfDdEfGH2aoed7Ic9g" source="_is3xCsD8EfGRQ5DltcXfJQ" target="_FV92gMD-EfGRQ5DltcXfJQ">
-          <children xmi:type="notation:Node" xmi:id="_UqcjkPDdEfGH2aoed7Ic9g" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UqcjkfDdEfGH2aoed7Ic9g" y="-10"/>
+        <edges xmi:type="notation:Edge" xmi:id="_tu69hPDxEfGH2aoed7Ic9g" type="4001" element="_tu3TJPDxEfGH2aoed7Ic9g" source="_is3xCsD8EfGRQ5DltcXfJQ" target="_FV92gMD-EfGRQ5DltcXfJQ">
+          <children xmi:type="notation:Node" xmi:id="_tu69iPDxEfGH2aoed7Ic9g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_tu69ifDxEfGH2aoed7Ic9g" y="-10"/>
           </children>
-          <children xmi:type="notation:Node" xmi:id="_UqcjkvDdEfGH2aoed7Ic9g" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Uqcjk_DdEfGH2aoed7Ic9g" y="10"/>
+          <children xmi:type="notation:Node" xmi:id="_tu69ivDxEfGH2aoed7Ic9g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_tu69i_DxEfGH2aoed7Ic9g" y="10"/>
           </children>
-          <children xmi:type="notation:Node" xmi:id="_UqcjlPDdEfGH2aoed7Ic9g" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UqcjlfDdEfGH2aoed7Ic9g" y="10"/>
+          <children xmi:type="notation:Node" xmi:id="_tu69jPDxEfGH2aoed7Ic9g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_tu69jfDxEfGH2aoed7Ic9g" y="10"/>
           </children>
-          <styles xmi:type="notation:ConnectorStyle" xmi:id="_UqcjjfDdEfGH2aoed7Ic9g"/>
-          <styles xmi:type="notation:FontStyle" xmi:id="_UqcjjvDdEfGH2aoed7Ic9g" fontName="Inter" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_Uqcjj_DdEfGH2aoed7Ic9g" points="[10, 0, -811, -8]$[811, 7, -10, -1]"/>
-          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_UqcjlvDdEfGH2aoed7Ic9g" id="(0.5,0.5)"/>
-          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_UqdKkPDdEfGH2aoed7Ic9g" id="(0.5,0.5)"/>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_tu69hfDxEfGH2aoed7Ic9g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_tu69hvDxEfGH2aoed7Ic9g" fontName="Inter" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_tu69h_DxEfGH2aoed7Ic9g" points="[10, 0, -811, -8]$[811, 7, -10, -1]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_tu69jvDxEfGH2aoed7Ic9g" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_tu69j_DxEfGH2aoed7Ic9g" id="(0.5,0.5)"/>
         </edges>
-        <edges xmi:type="notation:Edge" xmi:id="_UqdKkfDdEfGH2aoed7Ic9g" type="4001" element="_UqZgOvDdEfGH2aoed7Ic9g" source="_PBvcIvC9EfGH2aoed7Ic9g" target="__AwMJfC5EfGH2aoed7Ic9g">
-          <children xmi:type="notation:Node" xmi:id="_UqdKlfDdEfGH2aoed7Ic9g" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UqdKlvDdEfGH2aoed7Ic9g" y="-10"/>
+        <edges xmi:type="notation:Edge" xmi:id="_tu69kPDxEfGH2aoed7Ic9g" type="4001" element="_tu3TKfDxEfGH2aoed7Ic9g" source="_PBvcIvC9EfGH2aoed7Ic9g" target="__AwMJfC5EfGH2aoed7Ic9g">
+          <children xmi:type="notation:Node" xmi:id="_tu69lPDxEfGH2aoed7Ic9g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_tu69lfDxEfGH2aoed7Ic9g" y="-10"/>
           </children>
-          <children xmi:type="notation:Node" xmi:id="_UqdKl_DdEfGH2aoed7Ic9g" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UqdKmPDdEfGH2aoed7Ic9g" y="10"/>
+          <children xmi:type="notation:Node" xmi:id="_tu69lvDxEfGH2aoed7Ic9g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_tu69l_DxEfGH2aoed7Ic9g" y="10"/>
           </children>
-          <children xmi:type="notation:Node" xmi:id="_UqdKmfDdEfGH2aoed7Ic9g" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UqdKmvDdEfGH2aoed7Ic9g" y="10"/>
+          <children xmi:type="notation:Node" xmi:id="_tu69mPDxEfGH2aoed7Ic9g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_tu69mfDxEfGH2aoed7Ic9g" y="10"/>
           </children>
-          <styles xmi:type="notation:ConnectorStyle" xmi:id="_UqdKkvDdEfGH2aoed7Ic9g"/>
-          <styles xmi:type="notation:FontStyle" xmi:id="_UqdKk_DdEfGH2aoed7Ic9g" fontName="Inter" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UqdKlPDdEfGH2aoed7Ic9g" points="[0, 10, -3, -113]$[2, 113, -1, -10]"/>
-          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_UqdKm_DdEfGH2aoed7Ic9g" id="(0.5,0.5)"/>
-          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_UqdKnPDdEfGH2aoed7Ic9g" id="(0.5,0.5)"/>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_tu69kfDxEfGH2aoed7Ic9g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_tu69kvDxEfGH2aoed7Ic9g" fontName="Inter" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_tu69k_DxEfGH2aoed7Ic9g" points="[0, 10, -3, -113]$[2, 113, -1, -10]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_tu69mvDxEfGH2aoed7Ic9g" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_tu69m_DxEfGH2aoed7Ic9g" id="(0.5,0.5)"/>
         </edges>
-        <edges xmi:type="notation:Edge" xmi:id="_UqdKnfDdEfGH2aoed7Ic9g" type="4001" element="_UqZgP_DdEfGH2aoed7Ic9g" source="__AvlEvC5EfGH2aoed7Ic9g" target="_PBuOAvC9EfGH2aoed7Ic9g">
-          <children xmi:type="notation:Node" xmi:id="_UqdKofDdEfGH2aoed7Ic9g" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UqdKovDdEfGH2aoed7Ic9g" y="-10"/>
+        <edges xmi:type="notation:Edge" xmi:id="_tu69nPDxEfGH2aoed7Ic9g" type="4001" element="_tu3TLvDxEfGH2aoed7Ic9g" source="__AvlEvC5EfGH2aoed7Ic9g" target="_PBuOAvC9EfGH2aoed7Ic9g">
+          <children xmi:type="notation:Node" xmi:id="_tu7kkPDxEfGH2aoed7Ic9g" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_tu7kkfDxEfGH2aoed7Ic9g" y="-10"/>
           </children>
-          <children xmi:type="notation:Node" xmi:id="_UqdKo_DdEfGH2aoed7Ic9g" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UqdKpPDdEfGH2aoed7Ic9g" y="10"/>
+          <children xmi:type="notation:Node" xmi:id="_tu7kkvDxEfGH2aoed7Ic9g" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_tu7kk_DxEfGH2aoed7Ic9g" y="10"/>
           </children>
-          <children xmi:type="notation:Node" xmi:id="_UqdKpfDdEfGH2aoed7Ic9g" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UqdKpvDdEfGH2aoed7Ic9g" y="10"/>
+          <children xmi:type="notation:Node" xmi:id="_tu7klPDxEfGH2aoed7Ic9g" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_tu7klfDxEfGH2aoed7Ic9g" y="10"/>
           </children>
-          <styles xmi:type="notation:ConnectorStyle" xmi:id="_UqdKnvDdEfGH2aoed7Ic9g"/>
-          <styles xmi:type="notation:FontStyle" xmi:id="_UqdKn_DdEfGH2aoed7Ic9g" fontName="Inter" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_UqdKoPDdEfGH2aoed7Ic9g" points="[0, -10, 0, 101]$[0, -101, 0, 10]"/>
-          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_UqdKp_DdEfGH2aoed7Ic9g" id="(0.5,0.5)"/>
-          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_UqdKqPDdEfGH2aoed7Ic9g" id="(0.5,0.5)"/>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_tu69nfDxEfGH2aoed7Ic9g"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_tu69nvDxEfGH2aoed7Ic9g" fontName="Inter" fontHeight="8"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_tu69n_DxEfGH2aoed7Ic9g" points="[0, -10, 0, 101]$[0, -101, 0, 10]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_tu7klvDxEfGH2aoed7Ic9g" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_tu7kl_DxEfGH2aoed7Ic9g" id="(0.5,0.5)"/>
         </edges>
       </data>
     </ownedAnnotationEntries>
@@ -7270,7 +7270,7 @@
       <ownedDiagramElements xmi:type="diagram:DNode" uid="_iswcQsD8EfGRQ5DltcXfJQ" name="&lt;&lt;component>>&#xA;GuestRFIDCardCP:GuestRFIDCardCP [1..1]" width="15" height="7" resizeKind="NSEW">
         <target xmi:type="sysadl:ComponentUse" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite/@components[name='GuestRFIDCardCP']"/>
         <semanticElements xmi:type="sysadl:ComponentUse" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite/@components[name='GuestRFIDCardCP']"/>
-        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_iswcRcD8EfGRQ5DltcXfJQ" name="cardWriteIn : CredentialDataIPT" incomingEdges="_UqZgMPDdEfGH2aoed7Ic9g" width="2" height="2" resizeKind="NSEW">
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_iswcRcD8EfGRQ5DltcXfJQ" name="cardWriteIn : CredentialDataIPT" incomingEdges="_tu2sMPDxEfGH2aoed7Ic9g" width="2" height="2" resizeKind="NSEW">
           <target xmi:type="sysadl:PortUse" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite/@components[name='GuestRFIDCardCP']/@ports[name='cardWriteIn']"/>
           <semanticElements xmi:type="sysadl:PortUse" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite/@components[name='GuestRFIDCardCP']/@ports[name='cardWriteIn']"/>
           <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
@@ -7281,7 +7281,7 @@
           </ownedStyle>
           <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.sysadl.viewpoints/description/SysADL_vp.odesign#//@ownedViewpoints[name='SysADL.Structural']/@ownedRepresentations[name='SysADL.IBD']/@defaultLayer/@containerMappings[name='IBD.Config']/@subNodeMappings[name='IBD.Component%20']/@borderedNodeMappings[name='IBD.Component.PortUse']"/>
         </ownedBorderedNodes>
-        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_is0tscD8EfGRQ5DltcXfJQ" name="credOut : CredentialDataOPT" outgoingEdges="_HQnv7MD_EfGRQ5DltcXfJQ _UqZgNfDdEfGH2aoed7Ic9g" width="2" height="2" resizeKind="NSEW">
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_is0tscD8EfGRQ5DltcXfJQ" name="credOut : CredentialDataOPT" outgoingEdges="_HQnv7MD_EfGRQ5DltcXfJQ _tu3TJPDxEfGH2aoed7Ic9g" width="2" height="2" resizeKind="NSEW">
           <target xmi:type="sysadl:PortUse" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite/@components[name='GuestRFIDCardCP']/@ports[name='credOut']"/>
           <semanticElements xmi:type="sysadl:PortUse" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite/@components[name='GuestRFIDCardCP']/@ports[name='credOut']"/>
           <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
@@ -7314,7 +7314,7 @@
           </ownedStyle>
           <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.sysadl.viewpoints/description/SysADL_vp.odesign#//@ownedViewpoints[name='SysADL.Structural']/@ownedRepresentations[name='SysADL.IBD']/@defaultLayer/@containerMappings[name='IBD.Config']/@subNodeMappings[name='IBD.Component%20']/@borderedNodeMappings[name='IBD.Component.PortUse']"/>
         </ownedBorderedNodes>
-        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_pnD78cD8EfGRQ5DltcXfJQ" name="credentialDataOut : CredentialDataOPT" outgoingEdges="_UqZgMPDdEfGH2aoed7Ic9g" width="2" height="2" resizeKind="NSEW">
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_pnD78cD8EfGRQ5DltcXfJQ" name="credentialDataOut : CredentialDataOPT" outgoingEdges="_tu2sMPDxEfGH2aoed7Ic9g" width="2" height="2" resizeKind="NSEW">
           <target xmi:type="sysadl:PortUse" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite/@components[name='RFIDWriterCP']/@ports[name='credentialDataOut']"/>
           <semanticElements xmi:type="sysadl:PortUse" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite/@components[name='RFIDWriterCP']/@ports[name='credentialDataOut']"/>
           <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
@@ -7391,7 +7391,7 @@
           </ownedStyle>
           <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.sysadl.viewpoints/description/SysADL_vp.odesign#//@ownedViewpoints[name='SysADL.Structural']/@ownedRepresentations[name='SysADL.IBD']/@defaultLayer/@containerMappings[name='IBD.Config']/@subNodeMappings[name='IBD.Component%20']/@borderedNodeMappings[name='IBD.Component.PortUse']"/>
         </ownedBorderedNodes>
-        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_FV1TrsD-EfGRQ5DltcXfJQ" name="credIn : CredentialDataIPT" incomingEdges="_UqZgNfDdEfGH2aoed7Ic9g" width="2" height="2" resizeKind="NSEW">
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_FV1TrsD-EfGRQ5DltcXfJQ" name="credIn : CredentialDataIPT" incomingEdges="_tu3TJPDxEfGH2aoed7Ic9g" width="2" height="2" resizeKind="NSEW">
           <target xmi:type="sysadl:PortUse" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite/@components[name='POSTerminalCP']/@ports[name='credIn']"/>
           <semanticElements xmi:type="sysadl:PortUse" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite/@components[name='POSTerminalCP']/@ports[name='credIn']"/>
           <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
@@ -7446,7 +7446,7 @@
           </ownedStyle>
           <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.sysadl.viewpoints/description/SysADL_vp.odesign#//@ownedViewpoints[name='SysADL.Structural']/@ownedRepresentations[name='SysADL.IBD']/@defaultLayer/@containerMappings[name='IBD.Config']/@subNodeMappings[name='IBD.Component%20']/@borderedNodeMappings[name='IBD.Component.PortUse']"/>
         </ownedBorderedNodes>
-        <ownedBorderedNodes xmi:type="diagram:DNode" uid="__AEPovC5EfGH2aoed7Ic9g" name="fallbackRequestOut : AccessRequestOPT" outgoingEdges="_UqZgP_DdEfGH2aoed7Ic9g" width="2" height="2" resizeKind="NSEW">
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="__AEPovC5EfGH2aoed7Ic9g" name="fallbackRequestOut : AccessRequestOPT" outgoingEdges="_tu3TLvDxEfGH2aoed7Ic9g" width="2" height="2" resizeKind="NSEW">
           <target xmi:type="sysadl:PortUse" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite/@components[name='LocalGatewayCP']/@ports[name='fallbackRequestOut']"/>
           <semanticElements xmi:type="sysadl:PortUse" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite/@components[name='LocalGatewayCP']/@ports[name='fallbackRequestOut']"/>
           <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
@@ -7468,7 +7468,7 @@
           </ownedStyle>
           <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.sysadl.viewpoints/description/SysADL_vp.odesign#//@ownedViewpoints[name='SysADL.Structural']/@ownedRepresentations[name='SysADL.IBD']/@defaultLayer/@containerMappings[name='IBD.Config']/@subNodeMappings[name='IBD.Component%20']/@borderedNodeMappings[name='IBD.Component.PortUse']"/>
         </ownedBorderedNodes>
-        <ownedBorderedNodes xmi:type="diagram:DNode" uid="__AE2tfC5EfGH2aoed7Ic9g" name="cacheUpdateIn : CacheUpdateDataIPT" incomingEdges="_o94DjPC8EfGH2aoed7Ic9g _UqZgOvDdEfGH2aoed7Ic9g" width="2" height="2" resizeKind="NSEW">
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="__AE2tfC5EfGH2aoed7Ic9g" name="cacheUpdateIn : CacheUpdateDataIPT" incomingEdges="_o94DjPC8EfGH2aoed7Ic9g _tu3TKfDxEfGH2aoed7Ic9g" width="2" height="2" resizeKind="NSEW">
           <target xmi:type="sysadl:PortUse" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite/@components[name='LocalGatewayCP']/@ports[name='cacheUpdateIn']"/>
           <semanticElements xmi:type="sysadl:PortUse" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite/@components[name='LocalGatewayCP']/@ports[name='cacheUpdateIn']"/>
           <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
@@ -7501,7 +7501,7 @@
       <ownedDiagramElements xmi:type="diagram:DNode" uid="_PBasDvC9EfGH2aoed7Ic9g" name="&lt;&lt;component>>&#xA;CentralServerCP:CentralServerCP [1..1]" width="15" height="7" resizeKind="NSEW">
         <target xmi:type="sysadl:ComponentUse" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite/@components[name='CentralServerCP']"/>
         <semanticElements xmi:type="sysadl:ComponentUse" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite/@components[name='CentralServerCP']"/>
-        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_PBasEfC9EfGH2aoed7Ic9g" name="fallbackRequestIn : AccessRequestIPT" incomingEdges="_UqZgP_DdEfGH2aoed7Ic9g" width="2" height="2" resizeKind="NSEW">
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_PBasEfC9EfGH2aoed7Ic9g" name="fallbackRequestIn : AccessRequestIPT" incomingEdges="_tu3TLvDxEfGH2aoed7Ic9g" width="2" height="2" resizeKind="NSEW">
           <target xmi:type="sysadl:PortUse" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite/@components[name='CentralServerCP']/@ports[name='fallbackRequestIn']"/>
           <semanticElements xmi:type="sysadl:PortUse" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite/@components[name='CentralServerCP']/@ports[name='fallbackRequestIn']"/>
           <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
@@ -7534,7 +7534,7 @@
           </ownedStyle>
           <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.sysadl.viewpoints/description/SysADL_vp.odesign#//@ownedViewpoints[name='SysADL.Structural']/@ownedRepresentations[name='SysADL.IBD']/@defaultLayer/@containerMappings[name='IBD.Config']/@subNodeMappings[name='IBD.Component%20']/@borderedNodeMappings[name='IBD.Component.PortUse']"/>
         </ownedBorderedNodes>
-        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_PBbTGPC9EfGH2aoed7Ic9g" name="cacheOut : CacheUpdateDataOPT" outgoingEdges="_UqZgOvDdEfGH2aoed7Ic9g" width="2" height="2" resizeKind="NSEW">
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_PBbTGPC9EfGH2aoed7Ic9g" name="cacheOut : CacheUpdateDataOPT" outgoingEdges="_tu3TKfDxEfGH2aoed7Ic9g" width="2" height="2" resizeKind="NSEW">
           <target xmi:type="sysadl:PortUse" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite/@components[name='CentralServerCP']/@ports[name='cacheOut']"/>
           <semanticElements xmi:type="sysadl:PortUse" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite/@components[name='CentralServerCP']/@ports[name='cacheOut']"/>
           <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
@@ -7657,39 +7657,39 @@
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.sysadl.viewpoints/description/SysADL_vp.odesign#//@ownedViewpoints[name='SysADL.Structural']/@ownedRepresentations[name='SysADL.IBD']/@defaultLayer/@edgeMappings[name='IBD.Connectors']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_UqZgMPDdEfGH2aoed7Ic9g" name="CredentialDataCN : CredentialDataCN" sourceNode="_pnD78cD8EfGRQ5DltcXfJQ" targetNode="_iswcRcD8EfGRQ5DltcXfJQ">
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_tu2sMPDxEfGH2aoed7Ic9g" name="CredentialDataCN : CredentialDataCN" sourceNode="_pnD78cD8EfGRQ5DltcXfJQ" targetNode="_iswcRcD8EfGRQ5DltcXfJQ">
       <target xmi:type="sysadl:ConnectorUse" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite/@connectors[name='CredentialDataCN']"/>
       <semanticElements xmi:type="sysadl:ConnectorUse" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite/@connectors[name='CredentialDataCN']"/>
-      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_UqZgMfDdEfGH2aoed7Ic9g" size="2">
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_tu3TIPDxEfGH2aoed7Ic9g" size="2">
         <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.sysadl.viewpoints/description/SysADL_vp.odesign#//@ownedViewpoints[name='SysADL.Structural']/@ownedRepresentations[name='SysADL.IBD']/@defaultLayer/@edgeMappings[name='IBD.Connectors']/@style"/>
-        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_UqZgMvDdEfGH2aoed7Ic9g" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_tu3TIfDxEfGH2aoed7Ic9g" showIcon="false"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.sysadl.viewpoints/description/SysADL_vp.odesign#//@ownedViewpoints[name='SysADL.Structural']/@ownedRepresentations[name='SysADL.IBD']/@defaultLayer/@edgeMappings[name='IBD.Connectors']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_UqZgNfDdEfGH2aoed7Ic9g" name="CredentialDataCN : CredentialDataCN" sourceNode="_is0tscD8EfGRQ5DltcXfJQ" targetNode="_FV1TrsD-EfGRQ5DltcXfJQ">
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_tu3TJPDxEfGH2aoed7Ic9g" name="CredentialDataCN : CredentialDataCN" sourceNode="_is0tscD8EfGRQ5DltcXfJQ" targetNode="_FV1TrsD-EfGRQ5DltcXfJQ">
       <target xmi:type="sysadl:ConnectorUse" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite/@connectors[name='CredentialDataCN']"/>
       <semanticElements xmi:type="sysadl:ConnectorUse" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite/@connectors[name='CredentialDataCN']"/>
-      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_UqZgNvDdEfGH2aoed7Ic9g" size="2">
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_tu3TJfDxEfGH2aoed7Ic9g" size="2">
         <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.sysadl.viewpoints/description/SysADL_vp.odesign#//@ownedViewpoints[name='SysADL.Structural']/@ownedRepresentations[name='SysADL.IBD']/@defaultLayer/@edgeMappings[name='IBD.Connectors']/@style"/>
-        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_UqZgN_DdEfGH2aoed7Ic9g" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_tu3TJvDxEfGH2aoed7Ic9g" showIcon="false"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.sysadl.viewpoints/description/SysADL_vp.odesign#//@ownedViewpoints[name='SysADL.Structural']/@ownedRepresentations[name='SysADL.IBD']/@defaultLayer/@edgeMappings[name='IBD.Connectors']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_UqZgOvDdEfGH2aoed7Ic9g" name="CacheUpdateCN : CacheUpdateDataCN" sourceNode="_PBbTGPC9EfGH2aoed7Ic9g" targetNode="__AE2tfC5EfGH2aoed7Ic9g">
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_tu3TKfDxEfGH2aoed7Ic9g" name="CacheUpdateCN : CacheUpdateDataCN" sourceNode="_PBbTGPC9EfGH2aoed7Ic9g" targetNode="__AE2tfC5EfGH2aoed7Ic9g">
       <target xmi:type="sysadl:ConnectorUse" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite/@connectors[name='CacheUpdateCN']"/>
       <semanticElements xmi:type="sysadl:ConnectorUse" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite/@connectors[name='CacheUpdateCN']"/>
-      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_UqZgO_DdEfGH2aoed7Ic9g" size="2">
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_tu3TKvDxEfGH2aoed7Ic9g" size="2">
         <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.sysadl.viewpoints/description/SysADL_vp.odesign#//@ownedViewpoints[name='SysADL.Structural']/@ownedRepresentations[name='SysADL.IBD']/@defaultLayer/@edgeMappings[name='IBD.Connectors']/@style"/>
-        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_UqZgPPDdEfGH2aoed7Ic9g" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_tu3TK_DxEfGH2aoed7Ic9g" showIcon="false"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.sysadl.viewpoints/description/SysADL_vp.odesign#//@ownedViewpoints[name='SysADL.Structural']/@ownedRepresentations[name='SysADL.IBD']/@defaultLayer/@edgeMappings[name='IBD.Connectors']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_UqZgP_DdEfGH2aoed7Ic9g" name="AccessRequestCN : AccessRequestCN" sourceNode="__AEPovC5EfGH2aoed7Ic9g" targetNode="_PBasEfC9EfGH2aoed7Ic9g">
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_tu3TLvDxEfGH2aoed7Ic9g" name="AccessRequestCN : AccessRequestCN" sourceNode="__AEPovC5EfGH2aoed7Ic9g" targetNode="_PBasEfC9EfGH2aoed7Ic9g">
       <target xmi:type="sysadl:ConnectorUse" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite/@connectors[name='AccessRequestCN']"/>
       <semanticElements xmi:type="sysadl:ConnectorUse" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='HotelSystem']/@composite/@connectors[name='AccessRequestCN']"/>
-      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_UqZgQPDdEfGH2aoed7Ic9g" size="2">
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_tu3TL_DxEfGH2aoed7Ic9g" size="2">
         <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.sysadl.viewpoints/description/SysADL_vp.odesign#//@ownedViewpoints[name='SysADL.Structural']/@ownedRepresentations[name='SysADL.IBD']/@defaultLayer/@edgeMappings[name='IBD.Connectors']/@style"/>
-        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_UqZgQfDdEfGH2aoed7Ic9g" showIcon="false"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_tu3TMPDxEfGH2aoed7Ic9g" showIcon="false"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.sysadl.viewpoints/description/SysADL_vp.odesign#//@ownedViewpoints[name='SysADL.Structural']/@ownedRepresentations[name='SysADL.IBD']/@defaultLayer/@edgeMappings[name='IBD.Connectors']"/>
     </ownedDiagramElements>
@@ -9230,24 +9230,11 @@
               <styles xmi:type="notation:ShapeStyle" xmi:id="_UHVOYfDoEfGH2aoed7Ic9g" fontName="Inter" fontHeight="8"/>
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UHVOYvDoEfGH2aoed7Ic9g" x="1155" y="79" width="152" height="97"/>
             </children>
-            <children xmi:type="notation:Node" xmi:id="_mKP54PDrEfGH2aoed7Ic9g" type="3009" element="_mJgTAPDrEfGH2aoed7Ic9g">
-              <children xmi:type="notation:Node" xmi:id="_mKP54_DrEfGH2aoed7Ic9g" type="5004"/>
-              <children xmi:type="notation:Node" xmi:id="_mKP55PDrEfGH2aoed7Ic9g" type="7003">
-                <children xmi:type="notation:Node" xmi:id="_mKQg8PDrEfGH2aoed7Ic9g" type="3010" element="_mJsgQPDrEfGH2aoed7Ic9g">
-                  <styles xmi:type="notation:FontStyle" xmi:id="_mKQg8fDrEfGH2aoed7Ic9g" fontName="Inter" fontHeight="8"/>
-                  <layoutConstraint xmi:type="notation:Location" xmi:id="_mKQg8vDrEfGH2aoed7Ic9g"/>
-                </children>
-                <styles xmi:type="notation:SortingStyle" xmi:id="_mKP55fDrEfGH2aoed7Ic9g"/>
-                <styles xmi:type="notation:FilteringStyle" xmi:id="_mKP55vDrEfGH2aoed7Ic9g"/>
-              </children>
-              <styles xmi:type="notation:ShapeStyle" xmi:id="_mKP54fDrEfGH2aoed7Ic9g" fontName="Inter" fontHeight="8"/>
-              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mKP54vDrEfGH2aoed7Ic9g" x="1635" y="99"/>
-            </children>
             <styles xmi:type="notation:SortingStyle" xmi:id="_NDykIvAtEfGFbc-8zGH7Bw"/>
             <styles xmi:type="notation:FilteringStyle" xmi:id="_NDykI_AtEfGFbc-8zGH7Bw"/>
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_NDx9EfAtEfGFbc-8zGH7Bw" fontName="Inter" fontHeight="8"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_NDx9EvAtEfGFbc-8zGH7Bw" x="5" y="15" width="2516" height="771"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_NDx9EvAtEfGFbc-8zGH7Bw" x="670" y="200" width="2516" height="771"/>
         </children>
         <styles xmi:type="notation:DiagramStyle" xmi:id="_NDheYvAtEfGFbc-8zGH7Bw"/>
         <edges xmi:type="notation:Edge" xmi:id="_05xlQPAuEfGFbc-8zGH7Bw" type="4001" element="_05bnAfAuEfGFbc-8zGH7Bw" source="_UBGUgPAtEfGFbc-8zGH7Bw" target="_xh-YcPAtEfGFbc-8zGH7Bw">
@@ -10021,25 +10008,6 @@
             <description xmi:type="style:DotDescription" href="platform:/plugin/org.sysadl.viewpoints/description/SysADL_vp.odesign#//@ownedViewpoints[name='SysADL.Behavioral']/@ownedRepresentations[name='BDD.Behavior']/@defaultLayer/@containerMappings[name='BDD.Behavior.Self']/@subContainerMappings[name='BDD.Action']/@subNodeMappings[name='BDD.Action.InParams']/@style"/>
           </ownedStyle>
           <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.sysadl.viewpoints/description/SysADL_vp.odesign#//@ownedViewpoints[name='SysADL.Behavioral']/@ownedRepresentations[name='BDD.Behavior']/@defaultLayer/@containerMappings[name='BDD.Behavior.Self']/@subContainerMappings[name='BDD.Action']/@subNodeMappings[name='BDD.Action.InParams']"/>
-        </ownedElements>
-      </ownedDiagramElements>
-      <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_mJgTAPDrEfGH2aoed7Ic9g" name="&lt;&lt;activity>>&#xA;CentralServerAC">
-        <target xmi:type="sysadl:ActivityDef" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='CentralServerAC']"/>
-        <semanticElements xmi:type="sysadl:ActivityDef" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='CentralServerAC']"/>
-        <arrangeConstraints>KEEP_LOCATION</arrangeConstraints>
-        <arrangeConstraints>KEEP_SIZE</arrangeConstraints>
-        <arrangeConstraints>KEEP_RATIO</arrangeConstraints>
-        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_mJkkcPDrEfGH2aoed7Ic9g" iconPath="/org.sysadl.viewpoints/icons/Activity.gif" borderSize="1" borderSizeComputationExpression="1" backgroundStyle="GradientTopToBottom" foregroundColor="126,177,254">
-          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.sysadl.viewpoints/description/SysADL_vp.odesign#//@ownedViewpoints[name='SysADL.Behavioral']/@ownedRepresentations[name='BDD.Behavior']/@defaultLayer/@containerMappings[name='BDD.Behavior.Self']/@subContainerMappings[name='BDD.Activity']/@style"/>
-        </ownedStyle>
-        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.sysadl.viewpoints/description/SysADL_vp.odesign#//@ownedViewpoints[name='SysADL.Behavioral']/@ownedRepresentations[name='BDD.Behavior']/@defaultLayer/@containerMappings[name='BDD.Behavior.Self']/@subContainerMappings[name='BDD.Activity']"/>
-        <ownedElements xmi:type="diagram:DNodeListElement" uid="_mJsgQPDrEfGH2aoed7Ic9g" name="Open Activity Diagram">
-          <target xmi:type="sysadl:ActivityBody" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='CentralServerAC']/@body"/>
-          <semanticElements xmi:type="sysadl:ActivityBody" href="HotelSystem.sysadl#//@packages[name='HotelSystemComponents']/@definitions[name='CentralServerAC']/@body"/>
-          <ownedStyle xmi:type="diagram:Dot" uid="_mJsgQfDrEfGH2aoed7Ic9g" showIcon="false">
-            <description xmi:type="style:DotDescription" href="platform:/plugin/org.sysadl.viewpoints/description/SysADL_vp.odesign#//@ownedViewpoints[name='SysADL.Behavioral']/@ownedRepresentations[name='BDD.Behavior']/@defaultLayer/@containerMappings[name='BDD.Behavior.Self']/@subContainerMappings[name='BDD.Activity']/@subNodeMappings[name='BDD.Activity.Body']/@style"/>
-          </ownedStyle>
-          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.sysadl.viewpoints/description/SysADL_vp.odesign#//@ownedViewpoints[name='SysADL.Behavioral']/@ownedRepresentations[name='BDD.Behavior']/@defaultLayer/@containerMappings[name='BDD.Behavior.Self']/@subContainerMappings[name='BDD.Activity']/@subNodeMappings[name='BDD.Activity.Body']"/>
         </ownedElements>
       </ownedDiagramElements>
     </ownedDiagramElements>
